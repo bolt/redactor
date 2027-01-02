@@ -5,21 +5,25 @@ declare(strict_types=1);
 namespace Bolt\Redactor;
 
 use Bolt\Extension\BaseExtension;
+use Override;
 use Symfony\Component\Filesystem\Filesystem;
 
 class Extension extends BaseExtension
 {
+    #[Override]
     public function getName(): string
     {
         return 'Bolt Extension to add the Redactor FieldType';
     }
 
+    #[Override]
     public function initialize(): void
     {
         $this->addTwigNamespace('redactor');
         $this->addWidget(new RedactorInjectorWidget());
     }
 
+    #[Override]
     public function install(): void
     {
         /** @var string $projectDir */
