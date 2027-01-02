@@ -1,59 +1,60 @@
 (function($R)
 {
     $R.lang['sv'] = {
-        "format": "Format",
+        "format": "Formatering",
         "image": "Bild",
         "file": "Fil",
         "link": "Länk",
         "bold": "Fet",
         "italic": "Kursiv",
-        "deleted": "Överstruken",
+        "deleted": "Genomstruken",
         "underline": "Understruken",
         "superscript": "Upphöjd",
         "subscript": "Nedsänkt",
-        "bold-abbr": "B",
-        "italic-abbr": "I",
-        "deleted-abbr": "S",
+        "bold-abbr": "F",
+        "italic-abbr": "K",
+        "deleted-abbr": "G",
         "underline-abbr": "U",
-        "superscript-abbr": "Sup",
-        "subscript-abbr": "Sub",
-        "lists": "Lista",
+        "superscript-abbr": "Upph",
+        "subscript-abbr": "Neds",
+        "lists": "Listor",
         "link-insert": "Infoga länk",
         "link-edit": "Redigera länk",
-        "link-in-new-tab": "Öppna länk i nytt fönster",
-        "unlink": "Radera länk",
+        "link-in-new-tab": "Öppna länk i ny flik",
+        "unlink": "Ta bort länk",
         "cancel": "Avbryt",
         "close": "Stäng",
         "insert": "Infoga",
         "save": "Spara",
-        "delete": "Radera",
+        "delete": "Ta bort",
         "text": "Text",
         "edit": "Redigera",
         "title": "Titel",
-        "paragraph": "Normal text",
+        "paragraph": "Brödtext",
         "quote": "Citat",
         "code": "Kod",
-        "heading1": "Titel 1",
-        "heading2": "Titel 2",
-        "heading3": "Titel 3",
-        "heading4": "Titel 4",
-        "heading5": "Titel 5",
-        "heading6": "Titel 6",
+        "heading1": "Rubrik 1",
+        "heading2": "Rubrik 2",
+        "heading3": "Rubrik 3",
+        "heading4": "Rubrik 4",
+        "heading5": "Rubrik 5",
+        "heading6": "Rubrik 6",
+        "small": "Liten",
         "filename": "Namn",
         "optional": "valfritt",
-        "unorderedlist": "Osorterad lista",
-        "orderedlist": "Sorterad lista",
-        "outdent": "Minska utdrag",
-        "indent": "Öka utdrag",
+        "unorderedlist": "Punktlista",
+        "orderedlist": "Numrerad lista",
+        "outdent": "Minska indrag",
+        "indent": "Öka indrag",
         "horizontalrule": "Linje",
         "upload": "Ladda upp",
         "upload-label": "Släpp filer här eller klicka för att ladda upp",
-        "upload-change-label": "Drop a new image to change",
+        "upload-change-label": "Släpp en ny bild för att ändra",
         "accessibility-help-label": "Textredigerare",
-        "caption": "Undertext",
+        "caption": "Bildtext",
         "bulletslist": "Punkter",
         "numberslist": "Nummer",
-        "image-position": "Position",
+        "image-position": "Bildposition",
         "none": "Ingen",
         "left": "Vänster",
         "right": "Höger",
@@ -61,11 +62,57 @@
         "undo": "Ångra",
         "redo": "Gör om",
 
+        /* Alignment plugin */
+        "align": "Justera",
+        "align-left": "Vänsterjustera",
+        "align-center": "Mittenjustera",
+        "align-right": "Högerjustera",
+        "align-justify": "Marginaljustera",
+
+        /* Clips plugin */
+        "clips": "Klipp",
+        "clips-select": "Välj ett klipp",
+
+        /* Counter plugin */
+        "words": "ord",
+        "chars": "tecken",
+
+        /* Filemanager/Imagemanager plugin */
+        "choose": "Välj",
+
+        /* Font color plugin */
+        "fontcolor": "Textfärg",
+        "highlight": "Överstrykningsfärg",
+
+        /* Font family plugin */
+        "fontfamily": "Typsnitt",
+        "remove-font-family": "Återställ typsnitt",
+
+        /* Font size plugin */
+        "size": "Storlek",
+        "remove-size": "Återställ textstorlek",
+
+        /* Fullscreen plugin */
+        "fullscreen": "Fullskärm",
+
+        /* Inlinestyle plugin */
+        "style": "Stil",
+        "marked": "Markerad",
+        "shortcut": "Genväg",
+
+        /* Properties plugin */
+        "properties": "Egenskaper",
+        "id": "ID",
+        "classname": "Klass",
+
+        /* Specialchars plugin */
+        "specialchars": "Specialtecken",
+
         /* Table plugin */
         "table": "Tabell",
         "insert-table": "Infoga tabell",
         "insert-row-above": "Infoga rad ovanför",
-        "insert-row-below": "Infoga rad undertill",
+        "insert-row-below": "Infoga rad nedanför",
         "insert-column-left": "Infoga kolumn till vänster",
         "insert-column-right": "Infoga kolumn till höger",
         "add-head": "Lägg till rubrikrad",
@@ -74,34 +121,22 @@
         "delete-row": "Ta bort rad",
         "delete-table": "Ta bort tabell",
 
-        /* Fullscreen plugin */
-        "fullscreen": "Fullskärm",
+        /* Textdirection plugin */
+        "change-text-direction": "Textriktning",
+        "left-to-right": "Vänster till höger",
+        "right-to-left": "Höger till vänster",
 
-        /* Font color plugin */
-        "fontcolor": "Textfärg",
-        "highlight": "Färgöverstrykning",
+        /* Variable plugin */
+        "change": "Ändra",
+        "variable": "Variabel",
+        "variable-select": "Välj en variabel",
 
-        /* Font family plugin */
-        "fontfamily": "Typsnitt",
-        "remove-font-family": "Återställ typsnitt",
-
-        /* Font size plugin */
-        "size": "Storlek",
-        "remove-size":  "Återställ textstorlek",
-
-        /* Imagemanager/Filemanager plugin */
-        "choose": "Välj",
-
-        /* Alignment plugin */
-        "align": "Justera",
-    	"align-left": "Vänsterjustera",
-    	"align-center": "Mittenjustera",
-    	"align-right": "Högerjustera",
-    	"align-justify": "Marginaljustera",
-            
         /* Video plugin */
         "video": "Video",
-        "video-html-code": "Inbäddningslänk eller Youtube/Vimeo länk"
-   
+        "video-html-code": "Inbäddningskod för video eller YouTube/Vimeo-länk",
+
+        /* Widget plugin */
+        "widget": "Widget",
+        "widget-html-code": "Widget HTML-kod"
     };
 })(Redactor);

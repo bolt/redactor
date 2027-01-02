@@ -1,28 +1,28 @@
 (function($R)
 {
     $R.lang['no'] = {
-        "format": "Format",
+        "format": "Formatering",
         "image": "Bilde",
         "file": "Fil",
-        "link": "Link",
+        "link": "Lenke",
         "bold": "Fet",
         "italic": "Kursiv",
-        "deleted": "Gjennomstreking",
-        "underline": "Understreking",
-        "superscript": "Superscript",
-        "subscript": "Subscript",
+        "deleted": "Gjennomstreket",
+        "underline": "Understreket",
+        "superscript": "Hevet",
+        "subscript": "Senket",
         "bold-abbr": "F",
         "italic-abbr": "K",
-        "deleted-abbr": "S",
+        "deleted-abbr": "G",
         "underline-abbr": "U",
-        "superscript-abbr": "Sup",
-        "subscript-abbr": "Sub",
-        "lists": "Punkt",
-        "link-insert": "Sett inn link",
-        "link-edit": "Rediger link",
-        "link-in-new-tab": "Åpne link i ny fane",
-        "unlink": "Fjern Understreking",
-        "cancel": "Abryt",
+        "superscript-abbr": "Hev",
+        "subscript-abbr": "Senk",
+        "lists": "Lister",
+        "link-insert": "Sett inn lenke",
+        "link-edit": "Rediger lenke",
+        "link-in-new-tab": "Åpne lenke i ny fane",
+        "unlink": "Fjern lenke",
+        "cancel": "Avbryt",
         "close": "Lukk",
         "insert": "Sett inn",
         "save": "Lagre",
@@ -39,26 +39,104 @@
         "heading4": "Overskrift 4",
         "heading5": "Overskrift 5",
         "heading6": "Overskrift 6",
+        "small": "Liten",
         "filename": "Navn",
-        "optional": "valgfri",
-        "unorderedlist": "Unordered List",
-        "orderedlist": "Punktliste",
+        "optional": "valgfritt",
+        "unorderedlist": "Punktliste",
+        "orderedlist": "Nummerert liste",
         "outdent": "Reduser innrykk",
         "indent": "Øk innrykk",
         "horizontalrule": "Linje",
-        "upload": "Upload",
-        "upload-label": "Drop files here or click to upload",
-        "upload-change-label": "Drop a new image to change",
-        "accessibility-help-label": "Rik-tekst behandler",
+        "upload": "Last opp",
+        "upload-label": "Slipp filer her eller klikk for å laste opp",
+        "upload-change-label": "Slipp et nytt bilde for å endre",
+        "accessibility-help-label": "Rikteksteditor",
         "caption": "Bildetekst",
         "bulletslist": "Punkter",
         "numberslist": "Nummerering",
         "image-position": "Posisjon",
         "none": "Ingen",
         "left": "Venstre",
-        "right": "Høgre",
-        "center": "Senter",
-        "undo": "Undo",
-        "redo": "Redo"
+        "right": "Høyre",
+        "center": "Midtstilt",
+        "undo": "Angre",
+        "redo": "Gjør om",
+
+        /* Alignment plugin */
+        "align": "Juster",
+        "align-left": "Venstrejuster",
+        "align-center": "Midtstill",
+        "align-right": "Høyrejuster",
+        "align-justify": "Blokkjuster",
+
+        /* Clips plugin */
+        "clips": "Klipp",
+        "clips-select": "Velg et klipp",
+
+        /* Counter plugin */
+        "words": "ord",
+        "chars": "tegn",
+
+        /* Filemanager/Imagemanager plugin */
+        "choose": "Velg",
+
+        /* Font color plugin */
+        "fontcolor": "Tekstfarge",
+        "highlight": "Utheving",
+
+        /* Font family plugin */
+        "fontfamily": "Skrifttype",
+        "remove-font-family": "Fjern skrifttype",
+
+        /* Font size plugin */
+        "size": "Størrelse",
+        "remove-size": "Fjern skriftstørrelse",
+
+        /* Fullscreen plugin */
+        "fullscreen": "Fullskjerm",
+
+        /* Inlinestyle plugin */
+        "style": "Stil",
+        "marked": "Markert",
+        "shortcut": "Snarvei",
+
+        /* Properties plugin */
+        "properties": "Egenskaper",
+        "id": "ID",
+        "classname": "Klasse",
+
+        /* Specialchars plugin */
+        "specialchars": "Spesialtegn",
+
+        /* Table plugin */
+        "table": "Tabell",
+        "insert-table": "Sett inn tabell",
+        "insert-row-above": "Sett inn rad over",
+        "insert-row-below": "Sett inn rad under",
+        "insert-column-left": "Sett inn kolonne til venstre",
+        "insert-column-right": "Sett inn kolonne til høyre",
+        "add-head": "Legg til overskriftsrad",
+        "delete-head": "Slett overskriftsrad",
+        "delete-column": "Slett kolonne",
+        "delete-row": "Slett rad",
+        "delete-table": "Slett tabell",
+
+        /* Textdirection plugin */
+        "change-text-direction": "Tekstretning",
+        "left-to-right": "Venstre til høyre",
+        "right-to-left": "Høyre til venstre",
+
+        /* Variable plugin */
+        "change": "Endre",
+        "variable": "Variabel",
+        "variable-select": "Velg en variabel",
+
+        /* Video plugin */
+        "video": "Video",
+        "video-html-code": "Videoinnbyggingskode eller YouTube/Vimeo-lenke",
+
+        /* Widget plugin */
+        "widget": "Widget",
+        "widget-html-code": "Widget HTML-kode"
     };
 })(Redactor);
